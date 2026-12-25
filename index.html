@@ -58,6 +58,7 @@ nav a{text-decoration:none;color:var(--soft)}
 .doccard img{width:96px;height:96px;border-radius:50%;object-fit:cover;object-position:50% 50%;border:3px solid #fff}
 .doccard b{display:block;font-size:16px;line-height:1.35}
 .doccard span{display:block;font-size:13.5px;color:var(--soft);line-height:1.45}
+.doccard .nw{display:inline}
 .doccard .tick{color:var(--pinkdk);font-weight:600;margin-top:6px;font-size:14px}
 @media(max-width:760px){.hero{grid-template-columns:1fr}.hero .cta{display:none}.doccard{grid-template-columns:64px minmax(0,1fr);padding:12px 14px;border-radius:18px}.doccard img{width:64px;height:64px}}
 section[id],#fpanel{scroll-margin-top:72px}
@@ -153,12 +154,12 @@ body.planon{padding-bottom:calc(150px + env(safe-area-inset-bottom,0px))}
 .steps li::before{counter-increment:s;content:counter(s);width:44px;height:44px;border-radius:50%;background:var(--mint);color:#2b6b58;display:grid;place-items:center;font-weight:600;font-size:18px}
 .steps b{display:block;font-size:17px}
 .steps span{color:var(--soft);font-size:15px}
-.doc2{background:var(--blush);border-radius:24px;padding:22px;display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;align-items:center}
-.doc2 img{width:120px;height:150px;border-radius:16px;object-fit:cover;object-position:50% 25%}
+.doc2{background:var(--blush);border-radius:24px;padding:22px;display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;align-items:center}
+.doc2 img{width:150px;height:188px;border-radius:16px;object-fit:cover;object-position:50% 50%}
 .doc2 h3{font-size:21px}
 .doc2 p{margin:6px 0 0;color:var(--soft);font-size:15px}
 .doc2 ul{margin:10px 0 0;padding-left:18px;font-size:14.5px}
-@media(max-width:420px){.doc2{grid-template-columns:84px minmax(0,1fr);gap:14px;padding:16px;align-items:start}.doc2 img{width:84px;height:104px;border-radius:14px}.doc2 h3{font-size:19px}}
+@media(max-width:420px){.doc2{grid-template-columns:100px minmax(0,1fr);gap:14px;padding:16px;align-items:start}.doc2 img{width:100px;height:125px;border-radius:14px}.doc2 h3{font-size:19px}}
 
 /* Inside the clinic: swipeable photos with captions and arrow buttons */
 .carhead{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:18px}
@@ -203,8 +204,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-betw
     <div class="cta"><a class="btn pink" href="#find"><span class="th">ดูบริการและราคา</span><span class="en">See services &amp; prices</span></a><a class="btn line" href="https://line.me/R/ti/p/%40pierraskincare"><span class="th">แอดไลน์ @pierraskincare</span><span class="en">LINE @pierraskincare</span></a></div>
   </div>
   <a class="doccard" href="#doctor" style="text-decoration:none;color:inherit">
-    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' fill='%23ffffff'/%3E%3Ctext x='100' y='132' font-size='112' text-anchor='middle' fill='%23e0438f' font-family='Georgia,serif' font-weight='700'%3EP%3C/text%3E%3C/svg%3E" alt="">
-    <div><b><span class="th">คุณหมอประจำคลินิก</span><span class="en">Our doctor</span></b><span><span class="th">แพทย์เฉพาะทาง</span><span class="en">Specialist,</span> Diploma in Dermatology and Dermatosurgery</span><span class="tick"><span class="th">เราใส่ใจ มั่นใจได้ แพทย์ดูแลเองทุกเคส</span><span class="en">We care: the doctor sees every case personally</span></span></div>
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' fill='%23ffffff'/%3E%3Ctext x='100' y='132' font-size='112' text-anchor='middle' fill='%23e0438f' font-family='Georgia,serif' font-weight='700'%3EP%3C/text%3E%3C/svg%3E" alt="" width="240" height="240">
+    <div><b><span class="th">คุณหมอประจำคลินิก</span><span class="en">Our doctor</span></b><span><span class="th">แพทย์เฉพาะทาง <span class="nw">ประกาศนียบัตร</span>ด้าน<span class="nw">ตจวิทยา</span>และ<span class="nw">ตจศัลยศาสตร์</span></span><span class="en">Specialist, Diploma in Dermatology and Dermatosurgery</span></span><span class="tick"><span class="th">เราใส่ใจ มั่นใจได้ แพทย์ดูแลเองทุกเคส</span><span class="en">We care: the doctor sees every case personally</span></span></div>
   </a>
 </div></section>
 
@@ -255,14 +256,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-betw
 
 <section class="band" id="doctor" style="padding-top:0"><div class="wrap two">
   <div class="doc2">
-    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' fill='%23ffffff'/%3E%3Ctext x='100' y='132' font-size='112' text-anchor='middle' fill='%23e0438f' font-family='Georgia,serif' font-weight='700'%3EP%3C/text%3E%3C/svg%3E" alt="">
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' fill='%23ffffff'/%3E%3Ctext x='100' y='132' font-size='112' text-anchor='middle' fill='%23e0438f' font-family='Georgia,serif' font-weight='700'%3EP%3C/text%3E%3C/svg%3E" alt="" width="320" height="400">
     <div>
       <h3><span class="th">คุณหมอประจำคลินิก</span><span class="en">Our doctor</span></h3>
-      <p><span class="th">เพียร์ร่าคลินิกก่อตั้งเมื่อปี พ.ศ. 2565</span><span class="en">Pierra Clinic was founded in 2022.</span></p>
+      <p><span class="th">เพียร์ร่าคลินิกก่อตั้งเมื่อปี <span class="nw">พ.ศ. 2565</span></span><span class="en">Pierra Clinic was founded in 2022.</span></p>
       <ul>
-        <li><span class="th">แพทย์เฉพาะทาง</span><span class="en">Specialist,</span> Diploma in Dermatology and Dermatosurgery</li>
+        <li><span class="th">แพทย์เฉพาะทาง <span class="nw">ประกาศนียบัตร</span>ด้าน<span class="nw">ตจวิทยา</span>และ<span class="nw">ตจศัลยศาสตร์</span> (Diploma in Dermatology and Dermatosurgery)</span><span class="en">Specialist, Diploma in Dermatology and Dermatosurgery</span></li>
         <li><span class="th">รักษาโรคผิวหนัง หนังศีรษะ เล็บ สิว ฝ้า กระ</span><span class="en">Treats skin disease, scalp, nails, acne, melasma and freckles</span></li>
-        <li>Dermatology + Lifestyle Medicine</li>
+        <li><span class="th">ตจวิทยาควบคู่<span class="nw">เวชศาสตร์วิถีชีวิต</span> ดูแลทั้งผิวและปัจจัยชีวิต</span><span class="en">Dermatology + Lifestyle Medicine: the skin and the life around it</span></li>
       </ul>
     </div>
   </div>
@@ -298,7 +299,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-betw
     <dl>
       <dt><span class="th">ที่อยู่</span><span class="en">Address</span></dt><dd><span class="th">362 ถ.บางแวก (จรัญสนิทวงศ์ 13) แขวงบางแวก เขตภาษีเจริญ กรุงเทพฯ 10160</span><span class="en">362 Bang Waek Rd (Charan Sanitwong 13), Bang Waek, Phasi Charoen, Bangkok 10160</span></dd>
       <dt><span class="th">เวลา</span><span class="en">Hours</span></dt><dd><span class="th">จันทร์–อาทิตย์ 11:00–19:00 น.</span><span class="en">Mon–Sun 11:00–19:00</span></dd>
-      <dt><span class="th">จอดรถ</span><span class="en">Parking</span></dt><dd><span class="th">มีที่จอดรถบริเวณลานจอดของคลินิก</span><span class="en">Parking in the clinic's lot</span></dd>
+      <dt><span class="th">จอดรถ</span><span class="en">Parking</span></dt><dd><span class="th">จอดรถได้ที่ลานจอดของคลินิก</span><span class="en">Parking in the clinic's lot</span></dd>
       <dt>LINE</dt><dd>@pierraskincare</dd>
       <dt><span class="th">โทร</span><span class="en">Phone</span></dt><dd><a href="tel:+66844518249">084 451 8249</a></dd>
       <dt><span class="th">อีเมล</span><span class="en">Email</span></dt><dd>pierraskincare@gmail.com</dd>
